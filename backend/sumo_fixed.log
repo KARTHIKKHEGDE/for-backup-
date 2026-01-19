@@ -1,0 +1,19 @@
+***Starting server on port 54890 ***
+Loading net-file from 'C:\Users\91948\OneDrive\Desktop\aifortraffic\backend\sumo\networks\simple_intersection.net.xml' ... done (2ms).
+Loading done.
+Simulation started with time: 0.00.
+Error: tcpip::Socket::recvAndCheck @ recv: Socket reset by peer
+Quitting (on error).
+Simulation ended at time: 164.60
+Performance: 
+ Duration: 167.96s
+ TraCI-Duration: 154.59s
+ Real time factor: 0.980024
+ UPS: 422.517936
+Vehicles: 
+ Inserted: 112 (Loaded: 159)
+ Running: 50
+ Waiting: 45
+ Emergency Stops: 1
+ Emergency Braking: 1
+
